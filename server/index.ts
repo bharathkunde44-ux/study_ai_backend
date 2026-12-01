@@ -17,7 +17,7 @@ const allowedExactOrigins = new Set(
     .map((value) => value.trim().replace(/\/+$/, ''))
 );
 
-const vercelStudyAiPattern = /^https:\/\/study-ai(?:-[a-z0-9-]+)?\.vercel\.app$/;
+const vercelStudyAiPattern = /^https:\/\/study(?:-[a-z0-9-]+)?\.vercel\.app$/;
 
 // Enable CORS for local Vite dev server and deployed StudyAI frontend origins
 app.use(
