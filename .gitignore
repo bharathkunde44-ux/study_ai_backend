@@ -1,0 +1,23 @@
+# Dependencies & build output
+node_modules
+dist
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+*.local
+
+# Vercel
+.vercel
+
+# Editor / OS
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
